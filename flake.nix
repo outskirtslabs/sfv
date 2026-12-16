@@ -2,7 +2,7 @@
   description = "dev env";
 
   inputs = {
-    nixpkgs.url = "https://flakehub.com/f/NixOS/nixpkgs/0.1"; # tracks nixpkgs unstable branch
+    nixpkgs.url = "github:ramblurr/nixpkgs/channel/personal-unstable";
     devshell.url = "github:numtide/devshell";
     devshell.inputs.nixpkgs.follows = "nixpkgs";
     devenv.url = "github:ramblurr/nix-devenv";
@@ -55,22 +55,18 @@
       devShell =
         pkgs:
         let
-          jdkPackage = pkgs.jdk21;
-          clojure = pkgs.clojure.override { jdk = jdkPackage; };
+          jdk = pkgs.jdk21;
+          clojure = pkgs.clojure.override { inherit jdk; };
         in
         pkgs.devshell.mkShell {
           imports = [
             devenv.capsules.base
+            devenv.capsules.clojure
           ];
+          clojure.jdk = jdk;
           packages = [
             self.packages.${pkgs.system}.locker
-            clojure
-            jdkPackage
             pkgs.dumbpipe
-            pkgs.clojure-lsp
-            pkgs.clj-kondo
-            pkgs.cljfmt
-            pkgs.babashka
             pkgs.git
             pkgs.wget
             (pkgs.writeScriptBin "run-clojure-mcp" ''
