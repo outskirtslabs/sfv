@@ -1,5 +1,12 @@
 {
-  "git": {},
+  "git": {
+    "outskirtslabs/bb-tasks/efccaf815b98872f1b7729646a07de2455b6e533": {
+      "common_dir": "https/github.com/outskirtslabs/bb-tasks",
+      "rev": "efccaf815b98872f1b7729646a07de2455b6e533",
+      "sha256": "0j9bdc8wsr2mjpnp7gb1n9hjh1wszi1xnk4ii487fdfpa3rnnrki",
+      "url": "https://github.com/outskirtslabs/bb-tasks"
+    }
+  },
   "maven": {
     "aero/aero/1.1.6/aero-1.1.6.jar": {
       "sha256": "f4b0a9272da50c8091c5529c9fe355c47234f1eeb95fe92296e2c23f787f3d22"
@@ -82,17 +89,35 @@
     "com/cognitect/aws/api/0.8.824/api-0.8.824.pom": {
       "sha256": "94f1744d7c05f9f358a490289e46da90d6e82c702ea910dcc87668062f2791b8"
     },
+    "com/cognitect/aws/api/0.8.838/api-0.8.838.jar": {
+      "sha256": "4c139b48345ec6258eab9d8a4ca0c62a1060e9b8e7c91eaa65f20c593c087ff5"
+    },
+    "com/cognitect/aws/api/0.8.838/api-0.8.838.pom": {
+      "sha256": "384b1fd5ec3366929229c74c70f2f0963502a9a9c378fcb711a930b920af9db6"
+    },
     "com/cognitect/aws/endpoints/871.2.44.12/endpoints-871.2.44.12.jar": {
       "sha256": "2e1c2adb798b74e08dc3bb75544e5f9907e54f4996dcbaa8d19c893aa16aff26"
     },
     "com/cognitect/aws/endpoints/871.2.44.12/endpoints-871.2.44.12.pom": {
       "sha256": "4a6577cee3008ef1548fe0f18ef98a57c077943020ee2c2fe3f62ecee6fa40b7"
     },
+    "com/cognitect/aws/endpoints/871.2.47.0/endpoints-871.2.47.0.jar": {
+      "sha256": "a2177aeb4152190d44753a2c38c5a0693b48a9eb782ec0ea60443553f8f3af8f"
+    },
+    "com/cognitect/aws/endpoints/871.2.47.0/endpoints-871.2.47.0.pom": {
+      "sha256": "1caca3dcaaffc13fe64c8a43386958203e440dbc89460630aa90d4a5eb8075d9"
+    },
     "com/cognitect/aws/s3/871.2.43.0/s3-871.2.43.0.jar": {
       "sha256": "613341df6a0a295180efda19ff10eab8934b8609ab7aa8268c4a02f4f330602d"
     },
     "com/cognitect/aws/s3/871.2.43.0/s3-871.2.43.0.pom": {
       "sha256": "00f0718dbb06d92bd47cbf9af08a829ace95a3446c47cefc3b73dc315167cb5a"
+    },
+    "com/cognitect/aws/s3/871.2.46.17/s3-871.2.46.17.jar": {
+      "sha256": "cbcb19dcab49bd51dc1569c50f9e1faa600ca648074a4e32203db7b0f97ce31e"
+    },
+    "com/cognitect/aws/s3/871.2.46.17/s3-871.2.46.17.pom": {
+      "sha256": "e6911177f34e89211ede0b009e0f438db8c70310d98c4a2119f18355237ea171"
     },
     "com/fasterxml/jackson/core/jackson-annotations/2.12.4/jackson-annotations-2.12.4.jar": {
       "sha256": "f6aa3706a875689b66cdac3334f65dfdb795ccfad4117bf072893b196ed1ec8e"
@@ -265,8 +290,17 @@
     "eu/maveniverse/maven/mima/context/2.4.44/context-2.4.44.pom": {
       "sha256": "11e2557dd55607426c60af45d8f03fc4bc5d74484c4fd4998aeb41b404deaf3f"
     },
+    "eu/maveniverse/maven/mima/context/2.4.48/context-2.4.48.jar": {
+      "sha256": "031d0074d9b6ed3962df916ea850f3cb34ff1bf5698c67acc451f14ea1147632"
+    },
+    "eu/maveniverse/maven/mima/context/2.4.48/context-2.4.48.pom": {
+      "sha256": "763a5b355054f93091459af5dc40656c0628dd113f49979676147dac6720062e"
+    },
     "eu/maveniverse/maven/mima/extensions/extensions/2.4.44/extensions-2.4.44.pom": {
       "sha256": "f354f5203b2750c6884eb1564ef9ed6413135a3ea6ddfa4405e58350a53e4982"
+    },
+    "eu/maveniverse/maven/mima/extensions/extensions/2.4.48/extensions-2.4.48.pom": {
+      "sha256": "c74ec84c41a86b8a257d69e5d41f6f0d0d6ee9697255849f8bacd86d320d9a02"
     },
     "eu/maveniverse/maven/mima/extensions/mhc4/2.4.44/mhc4-2.4.44.jar": {
       "sha256": "a43380cb2123b606d2440d14dbbdfe9208d1dc3f36559719829f94c791c2885f"
@@ -274,17 +308,35 @@
     "eu/maveniverse/maven/mima/extensions/mhc4/2.4.44/mhc4-2.4.44.pom": {
       "sha256": "47a3e6a4aa47aeeaeb33e74dff04f2b3e7c1293ddbd4e8b56601ccd3dbd52408"
     },
+    "eu/maveniverse/maven/mima/extensions/mhc4/2.4.48/mhc4-2.4.48.jar": {
+      "sha256": "a37aeeb274f13dfdd79249627844ae4d9bd9995a20c259edd91db11a4584ce8c"
+    },
+    "eu/maveniverse/maven/mima/extensions/mhc4/2.4.48/mhc4-2.4.48.pom": {
+      "sha256": "ab6d110116f7ba6b6fc5edde8388428d93033d34f9d04d4577477f37b113cfc6"
+    },
     "eu/maveniverse/maven/mima/extensions/mmr/2.4.44/mmr-2.4.44.jar": {
       "sha256": "6ddf44ea76c9ad60afefd09f1255b9793edee63560bce4699a240abf168aaaf2"
     },
     "eu/maveniverse/maven/mima/extensions/mmr/2.4.44/mmr-2.4.44.pom": {
       "sha256": "bd43e2826f4dcf9834d872b0a3b4e9a32a3d62a3f5bd5c0d358f5a141d958cea"
     },
+    "eu/maveniverse/maven/mima/extensions/mmr/2.4.48/mmr-2.4.48.jar": {
+      "sha256": "27d2acaaecd4b849bf7fb993522ff6d3d167346010a69c333cf95ca2701c58a8"
+    },
+    "eu/maveniverse/maven/mima/extensions/mmr/2.4.48/mmr-2.4.48.pom": {
+      "sha256": "de99fbfef2666ec5c81e85bc7e7342b0557f90bc368d64bf8e8f596351ebcf3a"
+    },
     "eu/maveniverse/maven/mima/mima/2.4.44/mima-2.4.44.pom": {
       "sha256": "326e4ffdc42ac1078de173df4ab67e3c5c609402b20ac4fb9de2eb58aa638ce4"
     },
+    "eu/maveniverse/maven/mima/mima/2.4.48/mima-2.4.48.pom": {
+      "sha256": "0be767cbaa7e5c4de54f63a11453e9f5e18d838fe9ff21f9ba92df2032d7145b"
+    },
     "eu/maveniverse/maven/mima/runtime/runtime/2.4.44/runtime-2.4.44.pom": {
       "sha256": "10842cbbaba075b62a0e0fbe44d95da53d5ae4f93be606d532a55b2694e49747"
+    },
+    "eu/maveniverse/maven/mima/runtime/runtime/2.4.48/runtime-2.4.48.pom": {
+      "sha256": "83db3e713622dfad0e4c16a9e1c8b6858ec20db17eeaa4d28ac4990e5991da59"
     },
     "eu/maveniverse/maven/mima/runtime/standalone-shared/2.4.44/standalone-shared-2.4.44.jar": {
       "sha256": "aee5e7c077f7968da9bf0ba11bd20574e054ed75ea71065a6dd4552da87b21a2"
@@ -292,14 +344,29 @@
     "eu/maveniverse/maven/mima/runtime/standalone-shared/2.4.44/standalone-shared-2.4.44.pom": {
       "sha256": "4564c944cc92cebaa0b6044567f8f4332ed94c369db1ee5c6048fd56729ded2e"
     },
+    "eu/maveniverse/maven/mima/runtime/standalone-shared/2.4.48/standalone-shared-2.4.48.jar": {
+      "sha256": "82c0a73a084083abe91d239c79c1d362ca118267102cbe2838fb65556da9f39f"
+    },
+    "eu/maveniverse/maven/mima/runtime/standalone-shared/2.4.48/standalone-shared-2.4.48.pom": {
+      "sha256": "eac34d08be77dec3f1d3c78da5149182e7d72e4ef5b20a19ffe0a7ce4658e659"
+    },
     "eu/maveniverse/maven/mima/runtime/standalone-static/2.4.44/standalone-static-2.4.44.jar": {
       "sha256": "e9f2981e9f32723b74569ac5a829abd0e34bf6a5961d1e6578d7b284fedc36e4"
     },
     "eu/maveniverse/maven/mima/runtime/standalone-static/2.4.44/standalone-static-2.4.44.pom": {
       "sha256": "9665fea6eb496d21923c53620a72bc11aa28b7ce4aa9f743c00fd5847e26ff25"
     },
+    "eu/maveniverse/maven/mima/runtime/standalone-static/2.4.48/standalone-static-2.4.48.jar": {
+      "sha256": "4826602f60a61896628f335a13e202288dd298cbe785eaa72ced19fb25b7c364"
+    },
+    "eu/maveniverse/maven/mima/runtime/standalone-static/2.4.48/standalone-static-2.4.48.pom": {
+      "sha256": "e8fbf6efb9ccc80ff1eb319be6b08885025056d50471e6488e70270ce6fbf5af"
+    },
     "eu/maveniverse/maven/parent/parent/52/parent-52.pom": {
       "sha256": "ec0c2694d9958218506861f70a4c202efa746d7675b3a61ddcd95be43715f6ab"
+    },
+    "eu/maveniverse/maven/parent/parent/59/parent-59.pom": {
+      "sha256": "0dd18c55628f563ebe07c233654008f8ad90f3ea44d3ad780cef65174887ebd0"
     },
     "expound/expound/0.9.0/expound-0.9.0.jar": {
       "sha256": "d6a372609918e0351bfa6a8bd693d18bc199e8ba7aafaec11e895afae018f95c"
@@ -661,6 +728,12 @@
     "org/clojure/clojure/1.12.5/clojure-1.12.5.pom": {
       "sha256": "278c51d977c1968493d8d4cb0c5c60e2cb2550d60485c3813cf161e56af68858"
     },
+    "org/clojure/clojure/1.12.8/clojure-1.12.8.jar": {
+      "sha256": "7fbd2337e34ac57cb501d1b2238ca2544535e2cd62de271d3800f8d2afcfffb7"
+    },
+    "org/clojure/clojure/1.12.8/clojure-1.12.8.pom": {
+      "sha256": "ae6a264ba1e49a550b76c6f7f17591c97197c5a51b4ad78a5274cc69b7248c2d"
+    },
     "org/clojure/core.async/1.8.741/core.async-1.8.741.jar": {
       "sha256": "288489a4f0e580f43e1913cba842b32959ef01e2d1bc3a01db2e97c79c9c655a"
     },
@@ -733,6 +806,9 @@
     "org/clojure/pom.contrib/1.4.0/pom.contrib-1.4.0.pom": {
       "sha256": "0993676876081f491ba5af82fa6b5a037a3bee3a125a02d6d5e27aa29f356787"
     },
+    "org/clojure/pom.contrib/1.4.5/pom.contrib-1.4.5.pom": {
+      "sha256": "7fe48ba48dd49deec5721ef12b39e97b02cb2bcec37b6b3904b290dfece464b3"
+    },
     "org/clojure/spec.alpha/0.5.238/spec.alpha-0.5.238.jar": {
       "sha256": "94cd99b6ea639641f37af4860a643b6ed399ee5a8be5d717cff0b663c8d75077"
     },
@@ -763,11 +839,17 @@
     "org/clojure/tools.cli/1.4.256/tools.cli-1.4.256.pom": {
       "sha256": "fea131dc677622188e612abe45e892a1ca4598bef0f14465d38ba5d58f7ea9de"
     },
-    "org/clojure/tools.deps.cli/0.31.158/tools.deps.cli-0.31.158.jar": {
-      "sha256": "7dec0f951b3c5acfc4534545804f337539d4f919ab5f1ca1deb6736af18a076b"
+    "org/clojure/tools.deps.cli/0.33.172/tools.deps.cli-0.33.172.jar": {
+      "sha256": "f4f3cb42294df67f956a269b9251fb30d8b88e4733e14fc396d54a21723ecef3"
     },
-    "org/clojure/tools.deps.cli/0.31.158/tools.deps.cli-0.31.158.pom": {
-      "sha256": "40454637cc788957d3d8bcb02ac796b38d8d8f00435521f341373639d328a988"
+    "org/clojure/tools.deps.cli/0.33.172/tools.deps.cli-0.33.172.pom": {
+      "sha256": "ca389276d900ddd55173547fd0c03af6471137fb2f79953376b0e683e656ffea"
+    },
+    "org/clojure/tools.deps.edn/0.11.67/tools.deps.edn-0.11.67.jar": {
+      "sha256": "da363d54f433316b116bd888f097be3507449049d84a04e7dbd1e98e0d1e335c"
+    },
+    "org/clojure/tools.deps.edn/0.11.67/tools.deps.edn-0.11.67.pom": {
+      "sha256": "56faec569921badf22cb01feb7de9cbe2d89020624d01efd521d98f83e469def"
     },
     "org/clojure/tools.deps.edn/0.9.27/tools.deps.edn-0.9.27.jar": {
       "sha256": "d1e40c612a60f3afb025f60ebbbffac7f926c0aaf046c204755f207376ed509f"
@@ -781,11 +863,23 @@
     "org/clojure/tools.deps.maven-s3-transporter/0.1.3/tools.deps.maven-s3-transporter-0.1.3.pom": {
       "sha256": "756e50177de60cb0e5d0f0782d4897a3c41c478f28a0ee38374e6490c9bfcaa1"
     },
+    "org/clojure/tools.deps.maven-s3-transporter/0.1.4/tools.deps.maven-s3-transporter-0.1.4.jar": {
+      "sha256": "1268c3a369cf7a0e43cbabecb891335296e4b7bcf2ed7ee7fefda01fff68041c"
+    },
+    "org/clojure/tools.deps.maven-s3-transporter/0.1.4/tools.deps.maven-s3-transporter-0.1.4.pom": {
+      "sha256": "42ef2d76938d96679beaa2c744f8d70906b53f10682a658fad4d783fd5d7e506"
+    },
     "org/clojure/tools.deps/0.31.1629/tools.deps-0.31.1629.jar": {
       "sha256": "414ad23046949c398c03326e289836b4f499246d08861c3ec600eae342b01129"
     },
     "org/clojure/tools.deps/0.31.1629/tools.deps-0.31.1629.pom": {
       "sha256": "443db08e624a5be92f4f15d369b82930cb1c3252c6a14dcbd01287dc9ec49afc"
+    },
+    "org/clojure/tools.deps/0.33.1655/tools.deps-0.33.1655.jar": {
+      "sha256": "94b334becf219d40f222fe8fa560cd54c662d58d612c31969d14a08a79be2aba"
+    },
+    "org/clojure/tools.deps/0.33.1655/tools.deps-0.33.1655.pom": {
+      "sha256": "4234eab25e0e203f90aecd9004128e1eec1c237baf21b3a14ee796272cb89af8"
     },
     "org/clojure/tools.gitlibs/2.6.217/tools.gitlibs-2.6.217.jar": {
       "sha256": "508b27e12f0609e61046496f7ecfee2b364698763c5754e33b3e78781b69a286"
